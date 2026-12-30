@@ -1,5 +1,233 @@
 [
     {
+        "created_at": "2026-12-30T18:42:24.835227",
+        "dataset_name": "GSM6957625_NSCLC_KRAS_6_sn_counts.csv.gz",
+        "cells": 5791,
+        "inflamed": 1448,
+        "immune_excluded": 1448,
+        "accuracy": 0.696551724137931,
+        "precision": 0.7050359712230215,
+        "recall": 0.6758620689655173,
+        "f1_score": 0.0,
+        "ai_interpretation": "- The cohort shows a roughly equal split among immune‑excluded, intermediate, and inflamed states (≈24 % each), indicating a heterogeneous tumor microenvironment.  \n- Mean T‑cell and PD‑L1/myeloid scores are low (≈0.0003 and 0.008, respectively) and the overall immune‑state index is slightly negative, suggesting a modest baseline immune activity with a bias toward exclusion.  \n- The top predictive genes are dominated by markers linked to inflamed states (e.g., CHGA, KIF11, CD3E) and a few exclusion‑associated genes (C1QA, LINC00638, LINC01208), reflecting the model’s reliance on both immune‑activation and suppression signals.  \n- The classifier achieves ~70 % accuracy with comparable precision and recall (≈0.70/0.68), yielding an F1 score of 0.69, which is reasonable for a multi‑class immune‑state prediction but leaves room for improvement.  \n- A key limitation is that the model’s feature importances capture statistical associations rather than causal relationships; thus, gene contributions should be interpreted as correlates of immune state rather than drivers.",
+        "feature_importance": [
+            {
+                "Gene": "C1QA",
+                "Coefficient": -4.613566875457764,
+                "Importance": 4.613566875457764
+            },
+            {
+                "Gene": "CHGA",
+                "Coefficient": 1.1985279321670532,
+                "Importance": 1.1985279321670532
+            },
+            {
+                "Gene": "KIF11",
+                "Coefficient": 1.142582893371582,
+                "Importance": 1.142582893371582
+            },
+            {
+                "Gene": "CD3E",
+                "Coefficient": 1.0963826179504395,
+                "Importance": 1.0963826179504395
+            },
+            {
+                "Gene": "IGFBP6",
+                "Coefficient": 1.0673190355300903,
+                "Importance": 1.0673190355300903
+            },
+            {
+                "Gene": "ANKRD37",
+                "Coefficient": 1.0622502565383911,
+                "Importance": 1.0622502565383911
+            },
+            {
+                "Gene": "CCDC102B",
+                "Coefficient": 1.0601295232772827,
+                "Importance": 1.0601295232772827
+            },
+            {
+                "Gene": "NEURL2",
+                "Coefficient": 1.047844409942627,
+                "Importance": 1.047844409942627
+            },
+            {
+                "Gene": "LINC00638",
+                "Coefficient": -1.0411628484725952,
+                "Importance": 1.0411628484725952
+            },
+            {
+                "Gene": "LINC01208",
+                "Coefficient": -1.0103553533554077,
+                "Importance": 1.0103553533554077
+            },
+            {
+                "Gene": "MTCP1",
+                "Coefficient": 1.0065487623214722,
+                "Importance": 1.0065487623214722
+            },
+            {
+                "Gene": "LRATD2",
+                "Coefficient": 0.9959692358970642,
+                "Importance": 0.9959692358970642
+            },
+            {
+                "Gene": "KLRG1",
+                "Coefficient": -0.9888097643852234,
+                "Importance": 0.9888097643852234
+            },
+            {
+                "Gene": "MALL",
+                "Coefficient": -0.979340136051178,
+                "Importance": 0.979340136051178
+            },
+            {
+                "Gene": "LINC00472",
+                "Coefficient": 0.9734053015708923,
+                "Importance": 0.9734053015708923
+            },
+            {
+                "Gene": "AFAP1L2",
+                "Coefficient": 0.9711160659790039,
+                "Importance": 0.9711160659790039
+            },
+            {
+                "Gene": "GRIA1",
+                "Coefficient": 0.9691566228866577,
+                "Importance": 0.9691566228866577
+            },
+            {
+                "Gene": "FREM2",
+                "Coefficient": 0.9345102310180664,
+                "Importance": 0.9345102310180664
+            },
+            {
+                "Gene": "CXCL12",
+                "Coefficient": 0.9202614426612854,
+                "Importance": 0.9202614426612854
+            },
+            {
+                "Gene": "HSPG2",
+                "Coefficient": 0.9162249565124512,
+                "Importance": 0.9162249565124512
+            }
+        ]
+    },
+    {
+        "created_at": "2026-11-01T11:21:52.967238",
+        "dataset_name": "GSE297652_expression_matrix_data.csv.gz",
+        "cells": 3030,
+        "inflamed": 758,
+        "immune_excluded": 758,
+        "accuracy": 0.9967105263157895,
+        "precision": 1.0,
+        "recall": 0.993421052631579,
+        "f1_score": 0.0,
+        "ai_interpretation": "- **Immune‑state distribution**: The cohort is evenly split between immune‑excluded and inflamed states (≈25 % each), with the majority (≈50 %) classified as intermediate.  \n- **T‑cell and PD‑L1/myeloid signatures**: Mean scores are low (≈0.006 for T‑cell, 0.0056 for PD‑L1/myeloid), reflecting modest overall immune activity across the dataset.  \n- **Key model features**: Positive coefficients for CD3E, CD3D, CXCR4, CCL5, and CD96 strongly associate with the inflamed state, while negative coefficients for IFI30, LST1, TTC6, SGK1, and IFITM3 associate with immune‑excluded status.  \n- **Classifier performance**: Accuracy 0.997, precision 1.00, recall 0.993, and F1 0.997 indicate excellent discrimination between immune states in this sample.  \n- **Scientific limitation**: The analysis is based on a single dataset of 3,030 cells; generalizability to other tissues or larger cohorts remains untested.",
+        "feature_importance": [
+            {
+                "Gene": "CD3E",
+                "Coefficient": 0.4564838707447052,
+                "Importance": 0.4564838707447052
+            },
+            {
+                "Gene": "CD3D",
+                "Coefficient": 0.3827193081378937,
+                "Importance": 0.3827193081378937
+            },
+            {
+                "Gene": "CXCR4",
+                "Coefficient": 0.27307024598121643,
+                "Importance": 0.27307024598121643
+            },
+            {
+                "Gene": "IFI30",
+                "Coefficient": -0.27087968587875366,
+                "Importance": 0.27087968587875366
+            },
+            {
+                "Gene": "LST1",
+                "Coefficient": -0.2328445315361023,
+                "Importance": 0.2328445315361023
+            },
+            {
+                "Gene": "CCL5",
+                "Coefficient": 0.2189795970916748,
+                "Importance": 0.2189795970916748
+            },
+            {
+                "Gene": "TTC6",
+                "Coefficient": -0.21820807456970215,
+                "Importance": 0.21820807456970215
+            },
+            {
+                "Gene": "CD96",
+                "Coefficient": 0.21535444259643555,
+                "Importance": 0.21535444259643555
+            },
+            {
+                "Gene": "SGK1",
+                "Coefficient": -0.20876146852970123,
+                "Importance": 0.20876146852970123
+            },
+            {
+                "Gene": "IFITM3",
+                "Coefficient": -0.20510326325893402,
+                "Importance": 0.20510326325893402
+            },
+            {
+                "Gene": "IL32",
+                "Coefficient": 0.19877377152442932,
+                "Importance": 0.19877377152442932
+            },
+            {
+                "Gene": "CD52",
+                "Coefficient": 0.19580776989459991,
+                "Importance": 0.19580776989459991
+            },
+            {
+                "Gene": "HSPB1",
+                "Coefficient": -0.19372707605361938,
+                "Importance": 0.19372707605361938
+            },
+            {
+                "Gene": "CD247",
+                "Coefficient": 0.1929176300764084,
+                "Importance": 0.1929176300764084
+            },
+            {
+                "Gene": "FYN",
+                "Coefficient": 0.18500758707523346,
+                "Importance": 0.18500758707523346
+            },
+            {
+                "Gene": "RASGEF1B",
+                "Coefficient": -0.1841423362493515,
+                "Importance": 0.1841423362493515
+            },
+            {
+                "Gene": "CD69",
+                "Coefficient": 0.18375752866268158,
+                "Importance": 0.18375752866268158
+            },
+            {
+                "Gene": "FCER1G",
+                "Coefficient": -0.17839860916137695,
+                "Importance": 0.17839860916137695
+            },
+            {
+                "Gene": "PTPRC",
+                "Coefficient": 0.1766672283411026,
+                "Importance": 0.1766672283411026
+            },
+            {
+                "Gene": "IL7R",
+                "Coefficient": 0.17302455008029938,
+                "Importance": 0.17302455008029938
+            }
+        ]
+    },
+    {
         "created_at": "2026-10-08T06:33:25.479771",
         "dataset_name": "GSE297652_expression_matrix_data.csv.gz",
         "cells": 3030,
